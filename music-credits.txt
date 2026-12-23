@@ -1,0 +1,56 @@
+ECHO CASCADE — MUSIC CREDITS
+Hämtade 2026-12-22. Originalinspelningar, inte bearbetade. Filnamn har vid behov anpassats.
+The following tracks are included in Echo Cascade. Original recordings are unmodified.
+
+LICENSER OCH KREDITER
+Music by Eric Matyas – https://soundimage.org/
+Soundimage International Public License: https://soundimage.org/sample-page/
+Attribution: https://soundimage.org/attribution-info/
+Licensens ansvarsfriskrivning finns på licenssidan. Ange spårnamnen och kompositören i spelets egna krediter.
+
+Music by Kevin MacLeod – https://incompetech.com/
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Carefree: https://www.incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037
+Desert City: https://www.incompetech.com/music/royalty-free/index.html?isrc=USUAN1100564
+
+SPÅR OCH ORIGINALKÄLLOR
+
+1. Game Menu (Looping) – Eric Matyas
+Fil: Game-Menu_Looping.ogg
+Förslag: Huvudmeny. En mjuk start och en särskild menyidentitet.
+Originalkälla: https://soundimage.org/wp-content/uploads/2025/10/Game-Menu_Looping-1.ogg
+
+2. Carefree – Kevin MacLeod
+Fil: Carefree.mp3
+Förslag: Grönskande trädgård. Lättsam akustisk musik med ukulele, gitarr, marimba och slagverk.
+Originalkälla: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3
+
+4. Indian Ocean Twilight (Looping) – Eric Matyas
+Fil: Indian-Ocean-Twilight_Looping.mp3
+Förslag: Havsvärld. Lugnare, oceaninspirerad atmosfär.
+Originalkälla: https://soundimage.org/wp-content/uploads/2016/11/Indian-Ocean-Twilight_Looping.mp3
+
+5. Misty Bog (Looping) – Eric Matyas
+Fil: Misty-Bog_Looping.ogg
+Förslag: Mystisk grotta. Dunklare, mystisk stämning.
+Originalkälla: https://soundimage.org/wp-content/uploads/2025/10/Misty-Bog_Looping.ogg
+
+6. Desert City – Kevin MacLeod
+Fil: Desert-City.mp3
+Förslag: Ökenstad. Orientalisk atmosfär: dulcimer och slagverk.
+Originalkälla: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Desert%20City.mp3
+
+7. The Battle Begins – Eric Matyas
+Fil: The-Battle-Begins.ogg
+Förslag: Final eller bossbana. Dramatisk uppbyggnad för extra svåra banor.
+Originalkälla: https://soundimage.org/wp-content/uploads/2026/10/The-Battle-Begins.ogg
+
+9. Over Ancient Waters (Looping) – Eric Matyas
+Fil: Over-Ancient-Waters_Looping.mp3
+Förslag: Alternativ: undervattenstempel. Mytisk, havsinspirerad atmosfär.
+Originalkälla: https://soundimage.org/wp-content/uploads/2018/10/Over-Ancient-Waters_Looping.mp3
+
+10. Cool Puzzler – Eric Matyas
+Fil: Cool-Puzzler.mp3
+Förslag: Alternativ: bonusbana. Avslappnad funk.
+Originalkälla: https://soundimage.org/wp-content/uploads/2017/07/Cool-Puzzler.mp3
