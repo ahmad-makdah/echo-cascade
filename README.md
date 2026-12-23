@@ -7,7 +7,7 @@ Echo Cascade is an accessible match-three puzzle adventure for blind, low-vision
 Open the game in a web browser. Keyboard, touch and screen-reader controls are provided; no account or installation is required. The game supports Swedish, English and Arabic.
 
 - **Computer:** Arrow keys move the cursor; Enter or Space selects or swaps. Escape clears a selection. Press Escape twice quickly to return to the main menu after confirming. H gives a hint, R reads the row, C reads the column, B reads the board, and 1–6 preview piece sounds.
-- **Mobile:** Touch exploration is on by default on phones. Slide a finger over tiles to identify them without swapping. With VoiceOver or TalkBack, double-tap one tile to select it and double-tap an adjacent tile to swap. Without a screen reader, tap each tile once. The swipe pad and direction buttons remain available. Turn off touch exploration in Settings to restore the previous swipe-to-swap gesture.
+- **Mobile:** Touch exploration is on by default on phones. Slide a finger over tiles to hear the piece name and its row and column, without swapping. With VoiceOver or TalkBack, double-tap one tile to select it and double-tap an adjacent tile to swap. Without a screen reader, tap each tile once. The swipe pad and direction buttons remain available. Turn off touch exploration in Settings to restore the previous swipe-to-swap gesture.
 - **Audio:** Independent music, piece and effects volumes; optional speech and stereo positioning.
 - **Progress:** Progress is saved on your device. Export and import a backup in Settings.
 
