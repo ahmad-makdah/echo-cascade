@@ -1,0 +1,7 @@
+{
+  "name": "echo-cascade",
+  "private": true,
+  "version": "1.1.1",
+  "scripts": { "test": "node engine.test.js && node ui.test.js && node ui.test.js --touch && node persistence.test.js" },
+  "devDependencies": { "fake-indexeddb": "6.2.9" }
+}

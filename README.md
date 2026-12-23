@@ -9,7 +9,7 @@ Open the game in a web browser. Keyboard, touch and screen-reader controls are p
 - **Computer:** Arrow keys move the cursor; Enter or Space selects or swaps. Escape clears a selection. Press Escape twice quickly to return to the main menu after confirming. H gives a hint, R reads the row, C reads the column, B reads the board, and 1–6 preview piece sounds.
 - **Mobile:** Touch exploration is on by default on phones. Slide a finger over tiles to hear the piece name and its row and column, without swapping. With VoiceOver or TalkBack, double-tap one tile to select it and double-tap an adjacent tile to swap. Without a screen reader, tap each tile once. The swipe pad and direction buttons remain available. Turn off touch exploration in Settings to restore the previous swipe-to-swap gesture.
 - **Audio:** Independent music, piece and effects volumes; optional speech and stereo positioning.
-- **Progress:** Progress is saved on your device. Export and import a backup in Settings.
+- **Progress:** Each browser has its own private, automatically saved progress, with a second local IndexedDB copy. The same public game link never contains or transfers a player's save. Continue resumes the unfinished level; completed levels and stars are saved. Use the same regular browser; private mode, another app/browser or clearing website data can isolate or erase the save. Export and import a backup in Settings.
 
 ## Run locally
 
@@ -17,7 +17,7 @@ Open `index.html` or serve this directory with `python -m http.server 8765`. PWA
 
 ## Testing
 
-Run `node engine.test.js` and `node ui.test.js`. The engine test verifies a winning path for all 60 deterministic levels; the UI test covers navigation and progress in a simulated DOM. Real-world VoiceOver and TalkBack testing and further difficulty balancing are still planned.
+Run `npm install` and `npm test` for the development tests (the game itself has no package dependencies). The engine test verifies a winning path for all 60 deterministic levels; the UI tests cover navigation and touch controls in a simulated DOM. The persistence test uses an in-memory IndexedDB implementation and simulated separate browser contexts to verify save, resume, backup recovery, legacy saves and player isolation. Real-world VoiceOver and TalkBack testing and further difficulty balancing are still planned.
 
 ## Credits and licenses
 
